@@ -9,5 +9,15 @@
   },
   "homepage": "https://offmarketpool.de",
   "license": "Proprietary",
-  "keywords": ["immobilien", "real-estate", "off-market", "investment", "makler", "deutschland", "bewertung"]
+  "keywords": [
+    "immobilien",
+    "real-estate",
+    "off-market",
+    "investment",
+    "makler",
+    "deutschland",
+    "bewertung"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://offmarketpool.de/datenschutz"
 }
