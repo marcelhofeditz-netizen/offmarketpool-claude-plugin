@@ -1,0 +1,13 @@
+{
+  "name": "offmarketpool",
+  "version": "0.1.0",
+  "description": "Off-Market-Immobilien finden, anbieten und durchrechnen – mit Offmarketpool, der Off-Market-Plattform der Dr. Hofeditz Real Estate GmbH (Hamburg).",
+  "author": {
+    "name": "Dr. Hofeditz Real Estate GmbH",
+    "email": "marcel@offmarketpool.com",
+    "url": "https://offmarketpool.de"
+  },
+  "homepage": "https://offmarketpool.de",
+  "license": "Proprietary",
+  "keywords": ["immobilien", "real-estate", "off-market", "investment", "makler", "deutschland", "bewertung"]
+}

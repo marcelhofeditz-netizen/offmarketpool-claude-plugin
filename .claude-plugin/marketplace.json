@@ -1,0 +1,20 @@
+{
+  "name": "offmarketpool",
+  "owner": {
+    "name": "Dr. Hofeditz Real Estate GmbH",
+    "email": "marcel@offmarketpool.com"
+  },
+  "metadata": {
+    "description": "Offmarketpool für Claude – Off-Market-Immobilien finden, anbieten und durchrechnen."
+  },
+  "plugins": [
+    {
+      "name": "offmarketpool",
+      "source": "./",
+      "description": "Off-Market-Immobilien finden, anbieten und durchrechnen – mit dem Offmarketpool-Connector und vier Skills.",
+      "version": "0.1.0",
+      "category": "real-estate",
+      "homepage": "https://offmarketpool.de"
+    }
+  ]
+}
